@@ -1,0 +1,80 @@
+{
+  "id": "satoshi-taverna-1",
+  "title": "Город N — Постоялый двор, 1 этаж",
+  "description": "<p>Сцена «Город N — Постоялый двор, 1 этаж» для Foundry 14: зал на семь столов и длинный стол с лавками, стойка с бочонками и полками, кухня с открытым очагом, вертелом и хлебной печью, кладовая с бочками и мешками, гостиная с камином и ковром, лестница наверх, двор с поленницей, телегой и фонарём у входа. Карта из своего макета (Unreal → MiniMax H3 → правки), одна перспектива — камера над центром дома. Сцена 3800×3000, клетка 200 px = 5 фт (1,5 м), дом 15 × 11 клеток.</p><p>Три вида карты: статичная WebP 7980×6300, анимация детальная — ролик размером сцены на 15 кадрах, анимация плавная — 2496×1968 на 30 кадрах. В роликах мерцают свечи, бра и фонари (по слоям света из Unreal, с тенями), горят очаг, печь и камин, колышется трава, у фонаря и окон вьются мотыльки, по залу плывёт дымка.</p><p>Стены: по середине чёрного верха стен — сплошные, по кромке видимого пола с обеих сторон — только движение; окна — видно насквозь, не пройти; пять распашных дверей со створками-тайлами (вход, задняя дверь кухни, кухня — стойка, кухня — кладовая, кладовая — зал). Свет свечей, бра, фонарей, очага, печи и камина.</p><p>Полная версия: ещё два состояния — «Ночь» (луна через окна, угли в очаге, одна свеча на стойке, пылинки в лунных лучах) и «Закрыто» (вечерний свет, стулья на столах, огонь прогорел).</p>",
+  "version": "0.2.7",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Дед Сатоши",
+      "url": "https://vk.ru/dedsatoshi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "satoshi-bm",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-bm/module.json",
+        "compatibility": {
+          "minimum": "0.3.3"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "satoshi-bm": {
+      "label": "Постоялый двор — 1 этаж",
+      "group": "Город N",
+      "order": 1,
+      "thumb": "thumb.webp",
+      "modes": [
+        "static",
+        "sharp",
+        "medium"
+      ],
+      "states": [
+        {
+          "key": "vecher",
+          "label": "Вечер",
+          "icon": "fa-solid fa-mug-hot"
+        }
+      ],
+      "icon": "fa-solid fa-beer-mug-empty",
+      "modeInfo": {
+        "static": {
+          "label": "Статичная",
+          "fmt": "WebP",
+          "size": "7980×6300"
+        },
+        "sharp": {
+          "label": "Анимация · детальная",
+          "fmt": "WebM",
+          "size": "3792×3008",
+          "fps": 15
+        },
+        "medium": {
+          "label": "Анимация · плавная",
+          "fmt": "WebM",
+          "size": "2496×1968",
+          "fps": 30
+        }
+      },
+      "edition": "free",
+      "locked": [
+        "Ночь",
+        "Закрыто",
+        "пылинки в лунных лучах"
+      ]
+    }
+  },
+  "url": "https://github.com/hauquynhgiao980-prog/ded-satoshi",
+  "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-1/module.json",
+  "download": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-1/satoshi-taverna-1.zip"
+}
