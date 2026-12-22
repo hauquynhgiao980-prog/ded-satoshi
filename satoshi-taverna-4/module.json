@@ -1,0 +1,117 @@
+{
+  "id": "satoshi-taverna-4",
+  "title": "Город N — Постоялый двор, 3 этаж: квартира трактирщика",
+  "description": "<p>Сцена «Город N — Постоялый двор, 3 этаж: квартира трактирщика» для Foundry 14: прихожая с лестницей, гостиная с камином, стойкой, заваленной книгами, и шахматами, кабинет, спальня с лоханью, оружейная и тайная комната за шкафом, который отъезжает вдоль стены. Сцена 3800×3000, клетка 200 px = 5 фт (1,5 м).</p><p>Тайная комната на выбор, по кнопке: пусто, кости пропавших постояльцев, казна, клетки с кандалами (дверцы открываются), логово вампира.</p><p>Состояние «Вечер» в трёх видах: статичная WebP 7980×6300, анимация детальная — 15 кадров, анимация плавная — 30 кадров. Мерцают свечи и бра, горит камин, из труб тянется дым.</p><p>Стены, окна, четыре двери и потайной шкаф с анимацией, свет. Фишка в лохани погружается в воду. Переносной фонарь: подойти, нажать — висит на фишке и светит, нажать ещё раз — стоит на полу.</p><p>В полной версии (Boosty): ночь и гроб в цепях, который бьётся и по кнопке открывается.</p>",
+  "version": "0.1.8",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Дед Сатоши",
+      "url": "https://vk.ru/dedsatoshi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "satoshi-bm",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-bm/module.json",
+        "compatibility": {
+          "minimum": "0.3.4"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "satoshi-bm": {
+      "label": "Постоялый двор — 3 этаж: квартира",
+      "group": "Город N",
+      "order": 4,
+      "thumb": "thumb.webp",
+      "modes": [
+        "static",
+        "sharp",
+        "medium"
+      ],
+      "states": [
+        {
+          "key": "vecher",
+          "label": "Вечер",
+          "icon": "fa-solid fa-mug-hot"
+        }
+      ],
+      "icon": "fa-solid fa-key",
+      "modeInfo": {
+        "static": {
+          "label": "Статичная",
+          "fmt": "WebP",
+          "size": "7980×6300"
+        },
+        "sharp": {
+          "label": "Анимация · детальная",
+          "fmt": "WebM",
+          "size": "3792×3008",
+          "fps": 15
+        },
+        "medium": {
+          "label": "Анимация · плавная",
+          "fmt": "WebM",
+          "size": "2496×1968",
+          "fps": 30
+        }
+      },
+      "edition": "free",
+      "actions": [
+        {
+          "key": "n-pusto",
+          "label": "Тайная комната: пусто",
+          "icon": "fa-regular fa-square",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "n-kosti",
+          "label": "Тайная комната: кости",
+          "icon": "fa-solid fa-skull",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "n-kazna",
+          "label": "Тайная комната: казна",
+          "icon": "fa-solid fa-coins",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "n-kletki",
+          "label": "Тайная комната: клетки",
+          "icon": "fa-solid fa-link",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "n-grob",
+          "label": "Тайная комната: логово вампира",
+          "icon": "fa-solid fa-cross",
+          "toggle": true,
+          "free": true
+        }
+      ],
+      "locked": [
+        "Ночь",
+        "Гроб в цепях",
+        "Гроб открывается"
+      ]
+    }
+  },
+  "url": "https://github.com/hauquynhgiao980-prog/ded-satoshi",
+  "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-4/module.json",
+  "download": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-4/satoshi-taverna-4.zip"
+}
