@@ -1,0 +1,81 @@
+{
+  "id": "satoshi-taverna-2",
+  "title": "Город N — Постоялый двор, 2 этаж",
+  "description": "<p>Сцена «Город N — Постоялый двор, 2 этаж» для Foundry 14: четыре номера на две кровати, купальня с печью, котлом, кадкой и большой купелью, умывальня, нужник, бельевая, каминная у лестницы, галерея вокруг проёма над залом, балкон над входом. Внизу в проёме виден живой зал первого этажа. Сцена 3800×3000, клетка 200 px = 5 фт (1,5 м), дом 15 × 11 клеток.</p><p>Состояние «Вечер» в трёх видах: статичная WebP 7980×6300, анимация детальная — 15 кадров, анимация плавная — 30 кадров. Мерцают свечи, бра и фонари, горят камин и печь купальни, над водой пар, зал внизу живой.</p><p>Стены, окна, девять дверей со створками-тайлами, свет.</p><p>В полной версии (Boosty): ночь, пожар в номере 3 и волшебная купальня.</p>",
+  "version": "0.1.14",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Дед Сатоши",
+      "url": "https://vk.ru/dedsatoshi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "satoshi-bm",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-bm/module.json",
+        "compatibility": {
+          "minimum": "0.3.3"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "satoshi-bm": {
+      "label": "Постоялый двор — 2 этаж",
+      "group": "Город N",
+      "order": 2,
+      "thumb": "thumb.webp",
+      "modes": [
+        "static",
+        "sharp",
+        "medium"
+      ],
+      "states": [
+        {
+          "key": "vecher",
+          "label": "Вечер",
+          "icon": "fa-solid fa-mug-hot"
+        }
+      ],
+      "icon": "fa-solid fa-bed",
+      "modeInfo": {
+        "static": {
+          "label": "Статичная",
+          "fmt": "WebP",
+          "size": "7980×6300"
+        },
+        "sharp": {
+          "label": "Анимация · детальная",
+          "fmt": "WebM",
+          "size": "3792×3008",
+          "fps": 15
+        },
+        "medium": {
+          "label": "Анимация · плавная",
+          "fmt": "WebM",
+          "size": "2496×1968",
+          "fps": 30
+        }
+      },
+      "edition": "free",
+      "actions": [],
+      "locked": [
+        "Ночь",
+        "Пожар в номере 3",
+        "Волшебная купальня"
+      ]
+    }
+  },
+  "url": "https://github.com/hauquynhgiao980-prog/ded-satoshi",
+  "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-2/module.json",
+  "download": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-2/satoshi-taverna-2.zip"
+}
