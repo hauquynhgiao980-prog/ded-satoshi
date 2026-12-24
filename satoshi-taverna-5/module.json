@@ -1,0 +1,109 @@
+{
+  "id": "satoshi-taverna-5",
+  "title": "Город N — Постоялый двор, подвал",
+  "description": "<p>Сцена «Город N — Постоялый двор, подвал» для Foundry 14: винный погреб, пивоварня с чанами и колодцем, ледник; за кладкой — склеп с четырьмя саркофагами. Сцена 3800×3000, клетка 200 px = 5 фт (1,5 м).</p><p>Состояние «Вечер», три вида карты: «Живая карта» — 7980×6300, поверх неё горят факелы, лампы и свечи, комнаты дышат вместе с огнём, кнопки «Дымка», «Пылинки» и «Сквозняк»; «Статичная» — WebP 7980×6300; «Статичная · облегчённая» — WebP 3800×3000. Облегчённую каждый игрок может включить и только у себя, у остальных ничего не меняется.</p><p>Стены, свет, потайная дверь в кладке, лестница наверх — в кладовую 1 этажа. Переносной фонарь: подойти, нажать — висит на фишке и светит, нажать ещё раз — стоит на полу.</p><p>В полной версии (Boosty): «Ночь», где каждый факел, свеча и лампа зажигаются нажатием; обвал кладки, саркофаги, из которых поднимаются фишки мастера, туман; тайный ход за большой бочкой, яма-ловушка, логово контрабандистов у подземной реки и лодка, которая уплывает.</p>",
+  "version": "0.3.3",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Дед Сатоши",
+      "url": "https://vk.ru/dedsatoshi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "satoshi-bm",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-bm/module.json",
+        "compatibility": {
+          "minimum": "0.3.4"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "satoshi-bm": {
+      "label": "Постоялый двор — подвал",
+      "group": "Город N",
+      "order": 5,
+      "thumb": "thumb.webp",
+      "icon": "fa-solid fa-wine-bottle",
+      "modes": [
+        "live",
+        "static",
+        "legk"
+      ],
+      "states": [
+        {
+          "key": "svet",
+          "label": "Вечер",
+          "icon": "fa-solid fa-mug-hot"
+        }
+      ],
+      "modeInfo": {
+        "static": {
+          "label": "Статичная",
+          "fmt": "WebP",
+          "size": "7980×6300"
+        },
+        "live": {
+          "label": "Живая карта",
+          "fmt": "WebP + огонь",
+          "size": "7980×6300",
+          "fps": 60
+        },
+        "legk": {
+          "label": "Статичная · облегчённая",
+          "fmt": "WebP",
+          "size": "3800×3000"
+        }
+      },
+      "edition": "free",
+      "locked": [
+        "«Ночь»: каждый факел зажигается нажатием",
+        "обвал кладки, саркофаги и туман",
+        "тайный ход, яма-ловушка, логово контрабандистов, река с лодкой"
+      ],
+      "actions": [
+        {
+          "key": "kladka",
+          "label": "Кладка: обвал в склеп",
+          "icon": "fa-solid fa-hammer",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "kino",
+          "label": "Дымка",
+          "icon": "fa-solid fa-smog",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "pylinki",
+          "label": "Пылинки",
+          "icon": "fa-solid fa-sparkles",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "skvoznyak",
+          "label": "Сквозняк",
+          "icon": "fa-solid fa-wind",
+          "toggle": true,
+          "free": true
+        }
+      ]
+    }
+  },
+  "url": "https://github.com/hauquynhgiao980-prog/ded-satoshi",
+  "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-5/module.json",
+  "download": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-taverna-5/satoshi-taverna-5.zip"
+}
