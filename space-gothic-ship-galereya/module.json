@@ -1,0 +1,82 @@
+{
+  "id": "space-gothic-ship-galereya",
+  "title": "Space Gothic Ship — Обзорная галерея",
+  "description": "<p>Сцена «Обзорная галерея» корабля Space Gothic Ship для Foundry 14: стена окон в три яруса с круглой розой, за окнами космос; красная дорожка, вокс-когитатор на помосте, канделябры, звёздная карта в полу, балюстрада с фонарями над пропастью. Сцена 5600×4000, клетка 200 px = 5 фт (1,5 м), 28×20 клеток.</p><p>Три вида карты: «Живая карта» — 8960×6400, горят свечи, за окнами плывут туманность и звёзды, узор окон дышит на полу, бегут экраны; «Статичная» — WebP 8960×6400, без движения; «Статичная · облегчённая» — WebP 4480×3200. Облегчённую каждый игрок может включить и только у себя: настройки модуля или кнопка с пером.</p><p>Две двери с движущимися створками. Стены, свет и зрение жетонов настроены: взгляд к окнам и через балюстраду открыт, фишка за ограждение не проходит.</p><p>В полной версии (Boosty): приглушённый свет, только звёзды, тревога и прорыв варпа; за окнами открывается око, проплывает вражеский крейсер и рвётся под залпами батареи; из пропасти поднимается большой скат варпа.</p><p>Управление — окно «Карты Сатоши» (модуль satoshi-bm).</p>",
+  "version": "0.5.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Дед Сатоши",
+      "url": "https://vk.ru/dedsatoshi"
+    }
+  ],
+  "esmodules": [
+    "scripts/g1.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "satoshi-bm",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-bm/module.json",
+        "compatibility": {
+          "minimum": "0.3.4"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "satoshi-bm": {
+      "label": "Галерея",
+      "group": "Space Gothic Ship",
+      "order": 7,
+      "thumb": "g1/gal_g1_thumb_v1.webp",
+      "modes": [
+        "live",
+        "static",
+        "legk"
+      ],
+      "states": [
+        {
+          "key": "norm",
+          "label": "Обычный свет",
+          "icon": "fa-solid fa-fire"
+        }
+      ],
+      "icon": "fa-solid fa-church",
+      "modeInfo": {
+        "live": {
+          "label": "Живая карта",
+          "icon": "fa-solid fa-fire",
+          "fmt": "WebP + огонь",
+          "size": "8960×6400",
+          "fps": 60
+        },
+        "static": {
+          "label": "Статичная",
+          "fmt": "WebP",
+          "size": "8960×6400"
+        },
+        "legk": {
+          "label": "Статичная · облегчённая",
+          "icon": "fa-regular fa-image",
+          "fmt": "WebP",
+          "size": "4480×3200"
+        }
+      },
+      "edition": "free",
+      "locked": [
+        "приглушённый свет, только звёзды и тревога",
+        "прорыв варпа",
+        "око, крейсер и бортовой залп за окнами",
+        "скат из пропасти"
+      ]
+    }
+  },
+  "url": "https://github.com/hauquynhgiao980-prog/ded-satoshi",
+  "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/space-gothic-ship-galereya/module.json",
+  "download": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/space-gothic-ship-galereya/space-gothic-ship-galereya.zip"
+}
