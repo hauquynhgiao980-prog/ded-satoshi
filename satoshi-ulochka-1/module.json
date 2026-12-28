@@ -1,0 +1,185 @@
+{
+  "id": "satoshi-ulochka-1",
+  "title": "Город N — Улочка алхимика",
+  "description": "<p>Сцена «Город N — Улочка алхимика» для Foundry 13 и 14: квартал 22×21 клетка. Бакалея с печью, прилавком и кладовой, лавка алхимика с садом за высоким забором, жилой дом, парк с прудом, старым деревом и алтарём, улица с фонарями и переулки. Сцена 4400×4200, клетка 200 px = 5 фт (1,5 м).</p><p>Крыши: дома на улице закрыты крышей целиком. Зашли в дом или встали вплотную к открытой двери либо к окну — крыша этого дома исчезает, внутри видно туда, куда достаёт взгляд. Отошли — крыша вернулась. Крона дерева тает, когда к нему подходит фишка. В пруд можно зайти: фишка погружается, вокруг расходятся круги. Кнопка «Крыши» убирает крыши для всех, «Мастер видит сквозь крыши» — только у мастера.</p><p>Над трубами поднимается дым, на верёвках колышется бельё. В жилом доме живёт пёс: спит у камина, встречает гостей, выбегает на улицу. По улице проезжает карета с парой лошадей: её можно остановить в любой момент, а перед фишкой она остановится сама.</p><p>Одиннадцать распашных дверей. Время суток — «Вечер». Три вида карты: «Живая карта» — 7920×7560, поверх неё горят фонари, свечи и очаги, кнопки «Дымка», «Лучи», «Облака», «Пылинки» и «Ветер»; «Статичная» — WebP 7920×7560; «Статичная · облегчённая» — WebP 4400×4200, её каждый игрок может включить и только у себя.</p><p>В полной версии (Boosty): «День» и «Ночь»; вторые этажи лавки алхимика и бакалеи, куда фишка поднимается по лестнице; дерево в парке, которое просыпается; склянки алхимика, которые падают, бьются и возвращаются на полки; птицы над улицей.</p><p>Модели (Sketchfab, Creative Commons Attribution 4.0, изменены): колодец — Pigcraft, телега с сеном — DreamPolys, повозка с бочками — bogeo, дрова — orphanrtg, кот — mustafasahinfb, подсвечник — Svardz. Масляная лампа — martinrabanal20. Лошадь — Friesian Horse, vinish.dev (CC BY 4.0, изменена). Карета — Old West Stagecoach, mint.gg (CC0, изменена). Звуки — записи CC0: USC и Sunset Editorial (Craig Smith), trazzz123, Independent.nu, rubberduck, AntumDeluge, Till Behrend (TinyWorlds); лай — CC0. Пёс — Realistic Labrador, FeralMotion (Fab). Фактуры и растения — Poly Haven (CC0).</p>",
+  "version": "0.3.13",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Дед Сатоши",
+      "url": "https://vk.ru/dedsatoshi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "satoshi-bm",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-bm/module.json",
+        "compatibility": {
+          "minimum": "0.3.4"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "satoshi-bm": {
+      "label": "Улочка алхимика",
+      "group": "Город N",
+      "order": 20,
+      "thumb": "thumb.webp",
+      "modes": [
+        "live",
+        "static",
+        "legk"
+      ],
+      "states": [
+        {
+          "key": "vecher",
+          "label": "Вечер",
+          "icon": "fa-solid fa-cloud-moon"
+        }
+      ],
+      "icon": "fa-solid fa-house-chimney",
+      "modeInfo": {
+        "static": {
+          "label": "Статичная",
+          "fmt": "WebP",
+          "size": "7920×7560"
+        },
+        "live": {
+          "label": "Живая карта",
+          "fmt": "WebP + огонь",
+          "size": "7920×7560",
+          "fps": 60
+        },
+        "legk": {
+          "label": "Статичная · облегчённая",
+          "fmt": "WebP",
+          "size": "4400×4200"
+        }
+      },
+      "edition": "free",
+      "locked": [
+        "«День» и «Ночь»",
+        "вторые этажи лавки алхимика и бакалеи",
+        "дерево в парке просыпается",
+        "склянки алхимика падают и бьются",
+        "птицы над улицей"
+      ],
+      "actions": [
+        {
+          "key": "kryshi",
+          "label": "Крыши",
+          "icon": "fa-solid fa-house-chimney",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "glaz",
+          "label": "Мастер видит сквозь крыши",
+          "icon": "fa-solid fa-eye",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "pes",
+          "label": "Пёс",
+          "icon": "fa-solid fa-dog",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "pesUlica",
+          "label": "Пёс: гулять",
+          "icon": "fa-solid fa-paw",
+          "free": true
+        },
+        {
+          "key": "pesMesto",
+          "label": "Пёс: место",
+          "icon": "fa-solid fa-house-user",
+          "free": true
+        },
+        {
+          "key": "pesGolos",
+          "label": "Пёс: голос",
+          "icon": "fa-solid fa-bullhorn",
+          "free": true
+        },
+        {
+          "key": "kareta",
+          "label": "Карета",
+          "icon": "fa-solid fa-horse",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "karetaStoy",
+          "label": "Карета: ехать / стоять",
+          "icon": "fa-solid fa-hand",
+          "free": true
+        },
+        {
+          "key": "kino",
+          "label": "Дымка",
+          "icon": "fa-solid fa-smog",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "luchi",
+          "label": "Лучи",
+          "icon": "fa-solid fa-lightbulb",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "vitrazhi",
+          "label": "Облака",
+          "icon": "fa-solid fa-cloud",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "zvuki",
+          "label": "Звуки",
+          "icon": "fa-solid fa-volume-high",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "dym",
+          "label": "Дым из труб",
+          "icon": "fa-solid fa-cloud-arrow-up",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "pylinki",
+          "label": "Пылинки",
+          "icon": "fa-solid fa-sparkles",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "skvoznyak",
+          "label": "Ветер",
+          "icon": "fa-solid fa-wind",
+          "toggle": true,
+          "free": true
+        }
+      ],
+      "nomer": 5
+    }
+  },
+  "url": "https://github.com/hauquynhgiao980-prog/ded-satoshi",
+  "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-ulochka-1/module.json",
+  "download": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-ulochka-1/satoshi-ulochka-1.zip"
+}
