@@ -1,0 +1,170 @@
+{
+  "id": "satoshi-ploshchad-1",
+  "title": "Город N — Соборная площадь",
+  "description": "<p>Сцена «Город N — Соборная площадь» для Foundry 13 и 14: 28×26 клеток. Собор с папертью и витражами, фонтан со статуей королевы, книжная лавка, дом звонаря, пекарня, кузница с двором и горном, торговые ряды и погост. Сцена 5600×5200, клетка 200 px = 5 фт (1,5 м).</p><p>Пять торговых палаток — отдельные тайлы: их можно двигать. Токен подошёл вплотную с любой стороны — полотно тает, видно, что внутри; отошёл — палатка снова целая. Так же тает навес над горном во дворе кузницы. Через площадь проезжает карета с парой лошадей, каждый раз другой дорогой; перед токеном она остановится сама. В фонтан можно зайти: токен погружается, вокруг расходятся круги.</p><p>Крыши: дома закрыты крышей целиком. Зашли в дом или встали вплотную к открытой двери либо к окну — крыша этого дома исчезает, внутри видно туда, куда достаёт взгляд. Отошли — крыша вернулась. Кнопка «Крыши» убирает крыши для всех, «Мастер видит сквозь крыши» — только у мастера.</p><p>Одиннадцать распашных дверей: створка поворачивается, когда дверь открывают или закрывают.</p><p>Время суток: «Вечер». Три вида карты: «Живая карта» — 7980×7410, поверх неё горят фонари и свечи, а в горне, печи и очаге ходит живое пламя, в фонтане бьют струи; «Статичная» — WebP 7980×7410; «Статичная · облегчённая» — WebP 4480×4160, её каждый игрок может включить и только у себя.</p><p>В полной версии (Boosty): «День», «Сумерки» и «Ночь»; вторые этажи книжной лавки, пекарни, дома звонаря и кузницы, куда токен поднимается по лестнице.</p><p>Модели (Creative Commons Attribution, изменены): королева на фонтане — Houten beeld Barbara, 3dnederlandsmijnmuseum (CC BY 4.0); горгулья — Get Dead Entertainment; доспехи и шлемы — Pratas/ernst52, The Royal Armoury / Livrustkammaren; кузнечный инструмент — Mike Farrant, Ebethrone, Gintoki1234, Cyril43, iedalton, Flenehens, SebastianSosnowski; обиход — lessart, mtcollings, Igrodev, meerschaumdigital, eucocker, 3d-Pauer, unwave, FlukierJupiter, andreapena, BillieBones, Johana-PS, topfrank2013, Kigha, TheHuntMuseum, WirtualneMuzeaMalopolski, Pigcraft. Лошадь — Friesian Horse, vinish.dev (CC BY 4.0, изменена). Карета — Old West Stagecoach, mint.gg (CC0, изменена). Звуки — записи CC0. Статуи собора, фактуры и растения — Poly Haven (CC0).</p>",
+  "version": "0.3.5",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Дед Сатоши",
+      "url": "https://vk.ru/dedsatoshi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "satoshi-bm",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-bm/module.json",
+        "compatibility": {
+          "minimum": "0.3.8"
+        }
+      }
+    ]
+  },
+  "flags": {
+    "satoshi-bm": {
+      "label": "Соборная площадь",
+      "group": "Город N",
+      "order": 21,
+      "thumb": "thumb_v4.webp",
+      "modes": [
+        "live",
+        "static",
+        "legk"
+      ],
+      "states": [
+        {
+          "key": "vecher",
+          "label": "Вечер",
+          "icon": "fa-solid fa-cloud-moon"
+        }
+      ],
+      "icon": "fa-solid fa-church",
+      "modeInfo": {
+        "static": {
+          "label": "Статичная",
+          "fmt": "WebP",
+          "size": "7980×7410"
+        },
+        "live": {
+          "label": "Живая карта",
+          "fmt": "WebP + огонь",
+          "size": "7980×7410",
+          "fps": 60
+        },
+        "legk": {
+          "label": "Статичная · облегчённая",
+          "fmt": "WebP",
+          "size": "4480×4160"
+        }
+      },
+      "edition": "free",
+      "locked": [
+        "«День», «Сумерки» и «Ночь»",
+        "вторые этажи четырёх домов"
+      ],
+      "actions": [
+        {
+          "key": "kryshi",
+          "label": "Крыши",
+          "icon": "fa-solid fa-house-chimney",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "glaz",
+          "label": "Мастер видит сквозь крыши",
+          "icon": "fa-solid fa-eye",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "palatki",
+          "label": "Палатки",
+          "icon": "fa-solid fa-tent",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "naves",
+          "label": "Навес над горном",
+          "icon": "fa-solid fa-warehouse",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "palatkiMesto",
+          "label": "Палатки: на места",
+          "icon": "fa-solid fa-arrows-rotate",
+          "free": true
+        },
+        {
+          "key": "kareta",
+          "label": "Карета",
+          "icon": "fa-solid fa-horse",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "karetaStoy",
+          "label": "Карета: ехать / стоять",
+          "icon": "fa-solid fa-hand",
+          "free": true
+        },
+        {
+          "key": "kino",
+          "label": "Дымка",
+          "icon": "fa-solid fa-smog",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "luchi",
+          "label": "Лучи",
+          "icon": "fa-solid fa-lightbulb",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "vitrazhi",
+          "label": "Облака",
+          "icon": "fa-solid fa-cloud",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "zvuki",
+          "label": "Звуки",
+          "icon": "fa-solid fa-volume-high",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "pylinki",
+          "label": "Пылинки",
+          "icon": "fa-solid fa-sparkles",
+          "toggle": true,
+          "free": true
+        },
+        {
+          "key": "skvoznyak",
+          "label": "Ветер",
+          "icon": "fa-solid fa-wind",
+          "toggle": true,
+          "free": true
+        }
+      ],
+      "nomer": 6
+    }
+  },
+  "url": "https://github.com/hauquynhgiao980-prog/ded-satoshi",
+  "manifest": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-ploshchad-1/module.json",
+  "download": "https://raw.githubusercontent.com/hauquynhgiao980-prog/ded-satoshi/main/satoshi-ploshchad-1/satoshi-ploshchad-1.zip"
+}
